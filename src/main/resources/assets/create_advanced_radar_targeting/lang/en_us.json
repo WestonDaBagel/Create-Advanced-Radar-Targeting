@@ -1,0 +1,13 @@
+{
+  "itemGroup.create_advanced_radar_targeting": "Create: Advanced Radar Targeting",
+  "block.create_advanced_radar_targeting.example_block": "Example Block",
+  "item.create_advanced_radar_targeting.example_item": "Example Item",
+
+  "create_advanced_radar_targeting.configuration.title": "Create: Advanced Radar Targeting Config",
+  "create_advanced_radar_targeting.configuration.section.create_advanced_radar_targeting.common.toml": "General",
+  "create_advanced_radar_targeting.configuration.section.create_advanced_radar_targeting.common.toml.title": "General",
+  "create_advanced_radar_targeting.configuration.items": "Item List",
+  "create_advanced_radar_targeting.configuration.logDirtBlock": "Log Dirt Block",
+  "create_advanced_radar_targeting.configuration.magicNumberIntroduction": "Magic Number Text",
+  "create_advanced_radar_targeting.configuration.magicNumber": "Magic Number"
+}
